@@ -1,9 +1,11 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/vanilla-degus",
   "26.3": {
+    "2.0.1": "- Added sand, red sand, and gravel stashes with four-slot storage. \n - Added degu eating, sand bathing, cleanliness, grooming, begging, and digging behaviors. \n - Added held-item rendering, particles, poisonous potato and chorus fruit reactions, and expanded animations. \n - Fixed unreachable food, stash item, and corner navigation behavior. \n - Improved eating and stash item behavior in the air and across steps.",
     "1.7.0": "- Baby degus! Breeding now produces adorable baby degus with their own model and textures."
   },
   "26.2": {
+    "2.0.0": "- Added sand, red sand, and gravel stashes with four-slot storage. \n - Added degu eating, sand bathing, cleanliness, grooming, begging, and digging behaviors. \n - Added held-item rendering, particles, poisonous potato and chorus fruit reactions, and expanded animations.",
     "1.7.0": "- Baby degus! Breeding now produces adorable baby degus with their own model and textures.",
     "1.6.2": "- Spawn balance can now be tuned via config/vanilla_degus/spawn.json. \n - Degus can be tamed, fed, and healed with dry grass and dead bush. \n - Degus can eat a wider variety of plant-based foods. \n - Offspring can inherit a mix of their parents' collar colors. \n - Added more music discs degus can dance to. \n - Various fixes and adjustments."
   },
@@ -96,10 +98,10 @@
     "1.0.0": " - First release."
   },
   "promos": {
-    "26.3-latest": "1.7.0",
-    "26.3-recommended": "1.7.0",
-    "26.2-latest": "1.7.0",
-    "26.2-recommended": "1.7.0",
+    "26.3-latest": "2.0.1",
+    "26.3-recommended": "2.0.1",
+    "26.2-latest": "2.0.0",
+    "26.2-recommended": "2.0.0",
     "26.1-latest": "1.7.0",
     "26.1-recommended": "1.7.0",
     "1.21.11-latest": "1.6.2",
